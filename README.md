@@ -62,3 +62,9 @@ Each module covers one core engineering question and includes concept cards, Mer
 ## Notes
 
 Example limits, latencies, token counts and costs are illustrative, not universal defaults. External links point to third-party sites and may change over time.
+
+---
+
+## 📬 Connect with me
+
+Suggestions, questions or job opportunities? Reach me on LinkedIn: **[Srinivasa Pusuluri](https://www.linkedin.com/in/pusulurisrinivasa/)**
